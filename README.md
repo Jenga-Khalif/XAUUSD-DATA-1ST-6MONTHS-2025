@@ -1,0 +1,2 @@
+# XAUUSD-DATA-1ST-6MONTHS-2025
+For xau data
